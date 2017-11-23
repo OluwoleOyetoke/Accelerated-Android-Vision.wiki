@@ -1,5 +1,3 @@
-# Welcome to the Accelerated_Android_Vision wiki!
-
 ## 1.0 INTRODUCTION
 
 As we know, Computer Vision has risen beyond just a mere field of study and research area
