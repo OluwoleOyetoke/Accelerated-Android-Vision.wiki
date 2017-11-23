@@ -77,6 +77,3 @@ base on GitHub
 user’s mobile device. Uses ‘Toast’ to notify user of progress.
 6. Button – Start NN Operation: Starts passing captured video frame through CNN for
 detection and classification
-
-## 5.0 TIMELINE
-![Time Line](https://github.com/OluwoleOyetoke/Accelerated-Android-Vision/blob/master/app/sampledata/Timeline%20-%20JPG.JPG)
