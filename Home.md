@@ -65,7 +65,8 @@ b. Performs Neural Networks operation
 ## 4.0 SOFTWARE DESIGN
 The sections below provide more details on the Apps GUI and operation flow
 ### 4.1 GUI
-[add diagrams here]
+![GUI1](https://github.com/OluwoleOyetoke/Accelerated-Android-Vision/blob/master/app/sampledata/GUI1.JPG)
+![GUI2](https://github.com/OluwoleOyetoke/Accelerated-Android-Vision/blob/master/app/sampledata/GUI2.JPG)
 
 ### 4.2 APP FLOW / COMPONENT ANALYSIS
 1. Button - Start: Takes user to the NN view.
@@ -78,9 +79,6 @@ base on GitHub
 user’s mobile device. Uses ‘Toast’ to notify user of progress.
 6. Button – Start NN Operation: Starts passing captured video frame through CNN for
 detection and classification
-
-### 4.3 SOFTWARE CLASS DIAGRAM
-[add diagrams here]
 
 ## 5.0 TIMELINE
 ![Time Line](https://github.com/OluwoleOyetoke/Accelerated-Android-Vision/blob/master/app/sampledata/Timeline%20-%20JPG.JPG)
