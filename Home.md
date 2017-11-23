@@ -83,4 +83,4 @@ detection and classification
 [add diagrams here]
 
 ## 5.0 TIMELINE
-[add diagram here]
+![Time Line](https://github.com/OluwoleOyetoke/Accelerated-Android-Vision/blob/master/app/sampledata/Timeline%20-%20JPG.JPG)
